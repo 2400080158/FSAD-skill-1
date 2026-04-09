@@ -9,3 +9,7 @@ Tasks Completed:
 3. Staged and committed changes
 4. Connected to GitHub remote
 5. Created and merged branches
+
+Bug Fix Notes:
+- Fixed null pointer issue in main method
+- Added input validation
