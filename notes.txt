@@ -1,0 +1,11 @@
+Git Version Control - Project Notes
+=====================================
+Student ID: 2400080158
+GitHub: https://github.com/2400080158/FSAD-skill-1
+
+Tasks Completed:
+1. Initialized Git repository
+2. Created project files
+3. Staged and committed changes
+4. Connected to GitHub remote
+5. Created and merged branches
