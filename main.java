@@ -7,3 +7,8 @@ public class Main {
         System.out.println("This file demonstrates Git tracking.");
     }
 }
+
+    // Feature Update: Added greeting method
+    public static void greet(String name) {
+        System.out.println("Hello, " + name + "!");
+    }
